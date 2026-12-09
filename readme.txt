@@ -3,9 +3,9 @@
 Contributors: acmethemes
 Tags: one-column, two-columns, three-columns, four-columns, left-sidebar, right-sidebar, grid-layout, custom-background, custom-colors, custom-menu, custom-header, custom-logo, featured-images, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, blog, photography, portfolio
 Requires at least: 6.6
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.0.0
+Stable tag: 4.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,7 +51,10 @@ The exceptions to license are as follows:
 * https://pixabay.com/en/girl-swimming-pool-bikini-923573/
 * https://pixabay.com/en/girl-sword-rest-sensual-blonde-1271170/
 
-== Change log ==
+== Changelog ==
+
+= 4.0.1 - Dec 09 2026 =
+* Updated: WordPress 7.2 compatibility
 
 = 4.0.0 - Jul 14 2026 =
 * Updated: WordPress 7.0 compatibility
