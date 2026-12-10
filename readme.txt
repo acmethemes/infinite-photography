@@ -43,13 +43,6 @@ The exceptions to license are as follows:
 
 == Screenshots ==
 
-* banner-image.jpg https://unsplash.com/photos/3rcT6_NjjbU - License CC0 Public Domain ( https://unsplash.com/license )
-* https://pixabay.com/en/winter-redhead-female-portrait-1127201/
-* https://pixabay.com/en/girl-beauty-model-pretty-outside-1128523/
-* https://pixabay.com/en/aron-arsa-model-little-kissing-920236/
-* https://pixabay.com/en/model-arsa-aroni-photography-956676/
-* https://pixabay.com/en/girl-swimming-pool-bikini-923573/
-* https://pixabay.com/en/girl-sword-rest-sensual-blonde-1271170/
 
 == Changelog ==
 
